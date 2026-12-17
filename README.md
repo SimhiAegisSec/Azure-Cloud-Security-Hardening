@@ -1,4 +1,5 @@
 Azure Cloud Security Hardening: Cross-Region Private Link Integration
+
 🚀 Project Overview
 This project demonstrates the transition from a "Public-Facing" storage configuration to a Zero-Trust architecture. I intentionally deployed an "Insecure by Design" Storage Account and remediated it by implementing Private Link, disabling Shared Keys, and enforcing identity-based access (RBAC) across different Azure regions.
 
